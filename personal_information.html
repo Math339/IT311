@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Add Student – Step 1</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="nav-icon primary">
+          <i class="fa-solid fa-folder-open"></i>
+        </div>
+
+        <div class="sidebar-label">MENU</div>
+
+        <div class="sidebar-icon-row">
+          <div class="nav-icon primary small">
+            <i class="fa-solid fa-house"></i>
+          </div>
+          <div class="nav-icon small">
+            <i class="fa-solid fa-user-group"></i>
+          </div>
+          <div class="nav-icon small">
+            <i class="fa-solid fa-gear"></i>
+          </div>
+        </div>
+
+        <div class="sidebar-footer">
+          <div class="nav-icon primary">
+            <i class="fa-solid fa-user"></i>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <div class="main-inner">
+          <section class="card wizard-card">
+            <div class="step-label">Step 1 of 4</div>
+            <div class="progress-track">
+              <div class="progress-fill"></div>
+            </div>
+
+            <h2 class="wizard-title">Personal Information</h2>
+            <p class="wizard-subtitle">
+              Start by entering the student's basic personal details
+            </p>
+
+            <div class="form-grid two-col-with-upload">
+              <div class="upload-box">
+                Upload<br />Student<br />Photo
+              </div>
+
+              <div class="form-field">
+                <label class="form-label"
+                  >First Name <span class="required">*</span></label
+                >
+                <input type="text" class="form-input" />
+              </div>
+
+              <div class="form-field">
+                <label class="form-label"
+                  >Last Name <span class="required">*</span></label
+                >
+                <input type="text" class="form-input" />
+              </div>
+
+              <div></div>
+
+              <div class="form-field">
+                <label class="form-label"
+                  >Gender <span class="required">*</span></label
+                >
+                <select class="form-select">
+                  <option selected disabled>Select gender</option>
+                  <option>Male</option>
+                  <option>Female</option>
+                  <option>Prefer not to say</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label"
+                  >Date of Birth <span class="required">*</span></label
+                >
+                <input type="date" class="form-input" />
+              </div>
+
+              <div></div>
+
+              <div class="form-field">
+                <label class="form-label"
+                  >Nationality <span class="required">*</span></label
+                >
+                <input type="text" class="form-input" />
+              </div>
+            </div>
+
+            <div class="wizard-footer">
+              <button class="btn-outline-grey">Cancel</button>
+              <button class="btn-primary">Save &amp; Next Section</button>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

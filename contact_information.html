@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Add Student – Step 3</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="nav-icon primary">
+          <i class="fa-solid fa-folder-open"></i>
+        </div>
+
+        <div class="sidebar-label">MENU</div>
+
+        <div class="sidebar-icon-row">
+          <div class="nav-icon primary small">
+            <i class="fa-solid fa-house"></i>
+          </div>
+          <div class="nav-icon small">
+            <i class="fa-solid fa-user-group"></i>
+          </div>
+          <div class="nav-icon small">
+            <i class="fa-solid fa-gear"></i>
+          </div>
+        </div>
+
+        <div class="sidebar-footer">
+          <div class="nav-icon primary">
+            <i class="fa-solid fa-user"></i>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <div class="main-inner">
+          <section class="card wizard-card">
+            <div class="step-label">Step 3 of 4</div>
+            <div class="progress-track">
+              <div class="progress-fill step3"></div>
+            </div>
+
+            <h2 class="wizard-title">Contact Information</h2>
+            <p class="wizard-subtitle">
+              Please provide the student's contact and emergency details.
+            </p>
+
+            <div class="form-grid" style="margin-bottom: 16px">
+              <div class="form-field">
+                <label class="form-label"
+                  >Email Address <span class="required">*</span></label
+                >
+                <input type="email" class="form-input" />
+              </div>
+
+              <div class="form-field">
+                <label class="form-label"
+                  >Phone Number <span class="required">*</span></label
+                >
+                <input type="text" class="form-input" />
+              </div>
+
+              <div class="form-field" style="grid-column: 1 / span 2">
+                <label class="form-label"
+                  >Address <span class="required">*</span></label
+                >
+                <div style="display: flex; gap: 10px">
+                  <input type="text" class="form-input" style="flex: 1" />
+                  <button class="btn-square-plus">
+                    <span>+</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <h3
+              style="
+                font-size: 15px;
+                margin-top: 10px;
+                margin-bottom: 10px;
+                font-weight: 500;
+              "
+            >
+              Emergency Contact
+            </h3>
+
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label"
+                  >Full name <span class="required">*</span></label
+                >
+                <div style="display: flex; gap: 10px">
+                  <input type="text" class="form-input" style="flex: 1" />
+                  <button class="btn-square-plus">
+                    <span>+</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label"
+                  >Phone Number <span class="required">*</span></label
+                >
+                <div style="display: flex; gap: 10px">
+                  <input type="text" class="form-input" style="flex: 1" />
+                  <button class="btn-square-plus">
+                    <span>+</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="wizard-footer left">
+              <button class="btn-outline-grey">Previous</button>
+              <div style="display: flex; gap: 12px">
+                <button class="btn-primary">Review and Submit</button>
+                <button class="btn-outline-grey">Cancel</button>
+              </div>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

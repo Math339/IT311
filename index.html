@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <!-- use the common head above -->
+  <head>
+    <meta charset="UTF-8" />
+    <title>Student Records</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <div class="app-shell">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="nav-icon primary">
+          <i class="fa-solid fa-folder-open"></i>
+        </div>
+
+        <div class="sidebar-label">MENU</div>
+
+        <div class="sidebar-icon-row">
+          <div class="nav-icon primary small">
+            <i class="fa-solid fa-house"></i>
+          </div>
+          <div class="nav-icon small">
+            <i class="fa-solid fa-user-group"></i>
+          </div>
+          <div class="nav-icon small">
+            <i class="fa-solid fa-gear"></i>
+          </div>
+        </div>
+
+        <div class="sidebar-footer">
+          <div class="nav-icon primary">
+            <i class="fa-solid fa-user"></i>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Main content -->
+      <main class="main-content">
+        <div class="main-inner">
+          <h1 class="page-title">Student Records</h1>
+          <p class="page-subtitle">Manage student records</p>
+
+          <section class="card">
+            <!-- top row -->
+            <div class="records-header-row">
+              <div class="search-input-wrapper">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input
+                  type="text"
+                  class="search-input"
+                  placeholder="Search for student records..."
+                />
+              </div>
+
+              <button class="filter-btn">
+                <i class="fa-solid fa-filter"></i>
+                <span>Year Level</span>
+                <i class="fa-solid fa-caret-down"></i>
+              </button>
+
+              <button class="filter-btn">
+                <i class="fa-solid fa-filter"></i>
+                <span>Course</span>
+                <i class="fa-solid fa-caret-down"></i>
+              </button>
+
+              <button class="primary-btn">
+                <i class="fa-solid fa-plus"></i>
+                <span>Add Student</span>
+              </button>
+            </div>
+
+            <!-- table -->
+            <table class="records-table">
+              <thead>
+                <tr>
+                  <th class="checkbox-cell"></th>
+                  <th>Full Name</th>
+                  <th>Course</th>
+                  <th>ID Number</th>
+                  <th>Year Level</th>
+                  <th>Age</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="checkbox-cell">
+                    <input type="checkbox" />
+                  </td>
+                  <td>
+                    <div class="student-cell">
+                      <div class="avatar">
+                        <!-- placeholder avatar -->
+                        <img
+                          src="https://via.placeholder.com/80x80.png?text=A"
+                          alt="Student photo"
+                        />
+                      </div>
+                      <span class="student-name"
+                        >Andrei David Malabot</span
+                      >
+                    </div>
+                  </td>
+                  <td>BSIT</td>
+                  <td>230679</td>
+                  <td>4th</td>
+                  <td>21</td>
+                  <td>
+                    <div class="action-buttons">
+                      <button class="btn-sm btn-edit">
+                        <i class="fa-regular fa-pen-to-square"></i>
+                        <span>Edit</span>
+                      </button>
+                      <button class="btn-sm btn-delete">
+                        <i class="fa-regular fa-trash-can"></i>
+                        <span>Delete</span>
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </section>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Add Student – Step 2</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="nav-icon primary">
+          <i class="fa-solid fa-folder-open"></i>
+        </div>
+
+        <div class="sidebar-label">MENU</div>
+
+        <div class="sidebar-icon-row">
+          <div class="nav-icon primary small">
+            <i class="fa-solid fa-house"></i>
+          </div>
+          <div class="nav-icon small">
+            <i class="fa-solid fa-user-group"></i>
+          </div>
+          <div class="nav-icon small">
+            <i class="fa-solid fa-gear"></i>
+          </div>
+        </div>
+
+        <div class="sidebar-footer">
+          <div class="nav-icon primary">
+            <i class="fa-solid fa-user"></i>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <div class="main-inner">
+          <section class="card wizard-card">
+            <div class="step-label">Step 2 of 4</div>
+            <div class="progress-track">
+              <div class="progress-fill step2"></div>
+            </div>
+
+            <h2 class="wizard-title">Academic/Enrollment Information</h2>
+            <p class="wizard-subtitle">
+              Please fill in the student's enrollment and academic details
+            </p>
+
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label"
+                  >Course Enrollment <span class="required">*</span></label
+                >
+                <select class="form-select">
+                  <option selected disabled>Select course</option>
+                  <option>BSIT</option>
+                  <option>BSCS</option>
+                  <option>BSIS</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label"
+                  >Student ID <span class="required">*</span></label
+                >
+                <input type="text" class="form-input" />
+              </div>
+
+              <div class="form-field">
+                <label class="form-label"
+                  >Year Level <span class="required">*</span></label
+                >
+                <select class="form-select">
+                  <option selected disabled>Select year level</option>
+                  <option>1st</option>
+                  <option>2nd</option>
+                  <option>3rd</option>
+                  <option>4th</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label"
+                  >Academic Status <span class="required">*</span></label
+                >
+                <input type="text" class="form-input" />
+              </div>
+
+              <div class="form-field">
+                <label class="form-label"
+                  >Start Date <span class="required">*</span></label
+                >
+                <input type="date" class="form-input" />
+              </div>
+
+              <div class="form-field">
+                <label class="form-label"
+                  >Expected Graduation Date
+                  <span class="required">*</span></label
+                >
+                <input type="date" class="form-input" />
+              </div>
+            </div>
+
+            <div class="wizard-footer left">
+              <button class="btn-outline-grey">Previous</button>
+              <div style="display: flex; gap: 12px">
+                <button class="btn-primary">Next Step</button>
+                <button class="btn-success">Save</button>
+              </div>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
